@@ -21,7 +21,7 @@ from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 SHEET_ID = "1MLVZFRYAZORiZvW9CNXVQCdnst_FuXPoWOT9t_OFxOo"
-GID = "1356499676"
+GID = "1997478272"
 URL = f"https://docs.google.com/spreadsheets/d/{SHEET_ID}/export?format=csv&gid={GID}"
 OUT = Path(__file__).with_name("seats.js")
 # 시트에 번호가 없을 때 쓰는 보충 명단 (이름\t010-****-1234\t칩량). 커밋하지 않는다.
